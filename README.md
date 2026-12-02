@@ -54,19 +54,23 @@ It's winter, so the bonsai is under snow, and it gets dressed up as Christmas ge
 ## Latest projects
 
 ### 🎧 NuWave
-A music player for Android and Windows that streams your own library from a small server at home, so it feels like Spotify without the subscription. Swipe between songs, pull the player down to close, live lyrics you can tap to jump to, Smart Shuffle that mixes in picks from your listening, a share card, and a background that blends with each song's cover. On Windows it lives in the tray with a Windows 11-style flyout, an app-drawn right-click menu and a floating mini player with five skins, from a modern island to a 1999 chrome deck. Both apps update themselves. Kotlin and Compose Multiplatform, Media3 on Android, VLC and JNA on Windows. Private for now.
+A music player for Android and Windows that streams your own library from a small server at home, so it feels like Spotify without the subscription. Tap any song and it plays straight away, even one you don't own yet: a small relay on the server streams it while it downloads into the library, and the next song is fetched early so there are no gaps. A Today playlist picked from Islamabad's weather, the time and your mood, vibes like Gym, Night Drive, Punjabi and Sufi built from your own albums, song radio that keeps going, and fuzzy search where "gta6" finds the album. Swipe between songs, live lyrics, Smart Shuffle, background play and lock-screen controls. On Windows it lives in the tray with a Windows 11-style flyout, taskbar controls and a floating mini player with five skins. Both apps update themselves. Kotlin and Compose Multiplatform, Media3 on Android, VLC and JNA on Windows. Private for now.
 
 <table>
 <tr>
-<td width="32%"><img src="assets/nuwave/phone-now-playing.png" alt="NuWave playing Come Away With Me by Norah Jones, with Smart Shuffle and repeat one" /></td>
-<td width="32%"><img src="assets/nuwave/phone-home.png" alt="NuWave's home screen with Norah Jones, Black Panther, Eric Clapton and Lifehouse" /></td>
-<td><img src="assets/nuwave/windows-tray-flyout.png" alt="NuWave's Windows 11-style tray flyout" /></td>
+<td width="25%"><img src="assets/nuwave/home.png" alt="NuWave's home screen with the Today playlist card, quick picks and suggested songs" /></td>
+<td width="25%"><img src="assets/nuwave/vibe-page.png" alt="The Night Drive vibe, with a cover mosaic of The Weeknd, M83 and Drake albums" /></td>
+<td width="25%"><img src="assets/nuwave/search.png" alt="Searching gta6 finds Grand Theft Auto VI: The Album" /></td>
+<td width="25%"><img src="assets/nuwave/now-playing.png" alt="NuWave playing Never Left by Shubh" /></td>
 </tr>
 </table>
 
+<a href="assets/nuwave/nuwave-launch.mp4"><img src="assets/nuwave/video-poster.jpg" width="360" alt="Watch the 27-second NuWave video" /></a>
+<img src="assets/nuwave/windows-flyout.png" width="360" alt="NuWave's Windows 11-style tray flyout" />
+
 <img src="assets/nuwave/windows-island-skins.png" width="720" alt="NuWave's mini player in five skins: Modern, Chrome '99, Luna Media, Cassette Deck and Neon VFD" />
 
-<sub>Screenshots rendered from the app's UI code with albums from my own library.</sub>
+<sub>Screenshots and video rendered from the app's UI code with albums from my own library. Click the video poster to watch.</sub>
 
 ### 🎡 [Spoke](https://github.com/zainkhalid91/Spoke)
 A radial command wheel for Windows. Press a shortcut and a wheel of your apps, sites, folders, snippets and tools opens around the pointer. Built-in screenshot, colour picker and clipboard image history, several wheels with their own shortcuts, and **drop mode**: drag images onto the wheel to convert them, with the estimated output size on every format before you let go. Native C# with .NET 10 Native AOT and Direct2D, under 30 ms to open. Free and open source (MIT).
