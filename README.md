@@ -53,6 +53,21 @@ It's winter, so the bonsai is under snow, and it gets dressed up as Christmas ge
 
 ## Latest projects
 
+### 🎧 NuWave
+A music player for Android and Windows that streams your own library from a small server at home, so it feels like Spotify without the subscription. Swipe between songs, pull the player down to close, live lyrics you can tap to jump to, Smart Shuffle that mixes in picks from your listening, a share card, and a background that blends with each song's cover. On Windows it lives in the tray with a Windows 11-style flyout, an app-drawn right-click menu and a floating mini player with five skins, from a modern island to a 1999 chrome deck. Both apps update themselves. Kotlin and Compose Multiplatform, Media3 on Android, VLC and JNA on Windows. Private for now.
+
+<table>
+<tr>
+<td width="32%"><img src="assets/nuwave/phone-now-playing.png" alt="NuWave's now playing screen with Smart Shuffle, repeat one and a lossless tag" /></td>
+<td width="32%"><img src="assets/nuwave/phone-home.png" alt="NuWave's home screen with quick picks, your taste and trending songs" /></td>
+<td><img src="assets/nuwave/windows-tray-flyout.png" alt="NuWave's Windows 11-style tray flyout" /></td>
+</tr>
+</table>
+
+<img src="assets/nuwave/windows-island-skins.png" width="720" alt="NuWave's mini player in five skins: Modern, Chrome '99, Luna Media, Cassette Deck and Neon VFD" />
+
+<sub>Screenshots rendered from the app's UI code with made-up songs.</sub>
+
 ### 🎡 [Spoke](https://github.com/zainkhalid91/Spoke)
 A radial command wheel for Windows. Press a shortcut and a wheel of your apps, sites, folders, snippets and tools opens around the pointer. Built-in screenshot, colour picker and clipboard image history, several wheels with their own shortcuts, and **drop mode**: drag images onto the wheel to convert them, with the estimated output size on every format before you let go. Native C# with .NET 10 Native AOT and Direct2D, under 30 ms to open. Free and open source (MIT).
 
