@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
-<a href="https://zainkhalid91.github.io/Portfolio/"><b>Website</b></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/zain-ali-khalid/"><b>LinkedIn</b></a>
+<a href="https://zain-khalid.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/zain-ali-khalid/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="mailto:zain.khalid.2049@gmail.com"><b>Email</b></a>
 </p>
 
 I like drawing things by hand on a `Canvas`: games, dials, simulations, and apps that run on Android and Windows from the same code. The garden above is drawn the same way. It changes with the seasons, and the tree fills out as I contribute.
